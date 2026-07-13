@@ -1,8 +1,9 @@
 import axios from 'axios';
 
-// Create a configured Axios instance
+// In production (Vercel), VITE_API_URL points to the Render backend.
+// In development, Vite proxy handles /api requests so baseURL stays empty.
 const apiClient = axios.create({
-  baseURL: '', // Proxied automatically by Vite dev server
+  baseURL: import.meta.env.VITE_API_URL || '',
   headers: {
     'Content-Type': 'application/json',
   },

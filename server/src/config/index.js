@@ -14,7 +14,6 @@ const envSchema = z.object({
   PORT: z.string().transform((val) => parseInt(val, 10)).default('5000'),
   NODE_ENV: z.enum(['development', 'production', 'test']).default('development'),
   LLM_PROVIDER: z.string().default('google'),
-  MONGODB_URI: z.string().min(1, 'MONGODB_URI is required'),
   CLIENT_URL: z.string().default('http://localhost:5173'),
   FINANCIAL_PROVIDER: z.enum(['yahoo', 'fmp']).default('fmp'),
 });
@@ -44,8 +43,5 @@ export const config = {
   },
   finnhub: {
     apiKey: process.env.FINNHUB_API_KEY,
-  },
-  db: {
-    uri: envParse.data.MONGODB_URI,
   },
 };
