@@ -7,9 +7,9 @@ AI Product Development Engineer Take Home Assignment.
 ----------------------------------------------------------
 
 ## Live Demo
-- **Frontend URL**: [Insert Vercel URL Here]
-- **Backend URL**: [Insert Render URL Here]
-- **GitHub Repository**: [Insert GitHub URL Here]
+- **Frontend URL**: [https://ai-investment-research-agent-eight-rho.vercel.app](https://ai-investment-research-agent-eight-rho.vercel.app)
+- **Backend URL**: [https://ai-investment-research-server.onrender.com](https://ai-investment-research-server.onrender.com)
+- **GitHub Repository**: [https://github.com/bhashkar017/ai-investment-research-agent](https://github.com/bhashkar017/ai-investment-research-agent)
 
 ----------------------------------------------------------
 
