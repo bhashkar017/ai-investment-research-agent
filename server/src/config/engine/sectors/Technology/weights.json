@@ -1,0 +1,16 @@
+{
+  "categories": {
+    "growth": {
+      "weight": 30,
+      "metrics": ["revenueCagr3Y", "epsCagr3Y"]
+    },
+    "valuation": {
+      "weight": 15,
+      "metrics": ["priceToEarnings", "priceToBook", "priceToFcf", "evToEbitda"]
+    },
+    "profitability": {
+      "weight": 25,
+      "metrics": ["grossMargin", "operatingMargin"]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "categories": {
+    "financialHealth": {
+      "weight": 20,
+      "metrics": ["currentRatio", "debtToEquity"]
+    },
+    "cashFlow": {
+      "weight": 20,
+      "metrics": ["fcfMargin", "ocfToCurrentLiabilities"]
+    },
+    "valuation": {
+      "weight": 30,
+      "metrics": ["priceToEarnings", "priceToBook", "priceToFcf", "evToEbitda"]
+    },
+    "profitability": {
+      "weight": 20,
+      "metrics": ["grossMargin", "operatingMargin"]
+    },
+    "growth": {
+      "weight": 10,
+      "metrics": ["revenueCagr3Y", "epsCagr3Y"]
+    }
+  }
+}

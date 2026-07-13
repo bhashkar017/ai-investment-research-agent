@@ -1,0 +1,13 @@
+# dependency directory
+node_modules/
+
+# production
+dist/
+
+# logs
+*.log
+npm-debug.log*
+
+# system files
+.DS_Store
+Thumbs.db
