@@ -362,8 +362,17 @@ export const financialAnalystNode = async (state) => {
       currentPrice: quote?.price || quote?.currentPrice,
       beta: profile?.beta
     };
+// console.log("========== RAW METRICS ==========");
+// console.log(rawMetrics);
+// console.log("=================================");
+
+
 
     const validationResult = validateFinancialData(rawMetrics);
+
+    console.log("========== VALIDATION ==========");
+console.log(validationResult);
+console.log("================================");
     
     // Execution Logging: Provider and Validation
     logger.info(`[EXECUTION LOG] Provider Used: FMP/Finnhub/Mock`);

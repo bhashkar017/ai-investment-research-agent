@@ -248,13 +248,20 @@ export const getBalanceSheet = async (ticker) => {
   return {
     ticker,
     statements: history.map(s => ({
-      date: s.date || '',
-      totalAssets: s.totalAssets !== undefined ? s.totalAssets : null,
-      totalLiabilities: s.totalLiabilities !== undefined ? s.totalLiabilities : null,
-      totalEquity: s.totalStockholdersEquity !== undefined ? s.totalStockholdersEquity : null,
-      cash: s.cashAndCashEquivalents !== undefined ? s.cashAndCashEquivalents : null,
-      longTermDebt: s.longTermDebt !== undefined ? s.longTermDebt : null
-    }))
+  date: s.date || '',
+
+  totalAssets: s.totalAssets ?? null,
+  totalLiabilities: s.totalLiabilities ?? null,
+  totalEquity: s.totalStockholdersEquity ?? null,
+
+  cash: s.cashAndCashEquivalents ?? null,
+  longTermDebt: s.longTermDebt ?? null,
+
+  totalCurrentAssets: s.totalCurrentAssets ?? null,
+  totalCurrentLiabilities: s.totalCurrentLiabilities ?? null,
+  totalDebt: s.totalDebt ?? s.longTermDebt ?? null,
+  cashAndEquivalents: s.cashAndCashEquivalents ?? null
+}))
   };
 };
 
